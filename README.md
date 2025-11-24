@@ -1,4 +1,4 @@
-# SmartLibrary - Digital Library Management and Recommendation System
+# Digital Library Management System
 
 ## Overview
 SmartLibrary is a Java-based command-line application for managing a digital library. It allows users to register, search for books, borrow and return them, and get personalized reading recommendations. The project demonstrates OOP principles, modular design, and core Java functionalities including file handling, collections, and basic algorithms.
@@ -31,8 +31,11 @@ SmartLibrary is a Java-based command-line application for managing a digital lib
     java Main
     ```
 
-## Testing Instructions
-JUnit tests are located in `tests/`. Run using your IDE or CLI (e.g., `java org.junit.runner.JUnitCore LibraryTest`).
-
 ## Screenshots
-*(Add screenshots of CLI usage here)*
+*(Screen shot of the project)*
+### User registration and login
+<img width="1596" height="521" alt="image" src="https://github.com/user-attachments/assets/06ec255b-eca1-4911-adcb-6861fb3d3d60" />
+
+### user interaction
+<img width="1823" height="965" alt="image" src="https://github.com/user-attachments/assets/fa231159-5d29-4e45-ab10-92df0bd9df07" />
+
